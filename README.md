@@ -234,3 +234,7 @@ El sistema modela una estructura de datos relacional para la administración log
 
 
 * Un viaje contiene una o más asignaciones de personal de conducción.
+
+
+<img width="960" height="1280" alt="10" src="https://github.com/user-attachments/assets/1c554ae1-9702-4cbc-a0fe-3fc9761fa678" />
+
